@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Fixed
+
+- The package now asks for Python 3.12 or newer. It said 3.10, but `pdf-edit-engine` needs 3.12, so installing it on an
+  older Python always failed.
+
 ## [0.2.0] — 2026-06-02
 
 **Rewritten as a native Python (FastMCP) MCP server.** Co-versioned with

@@ -7,7 +7,7 @@ MCP server for editing text in existing PDFs through content-stream surgery. Tar
 [![PyPI version](https://img.shields.io/pypi/v/pdf-edit-mcp)](https://pypi.org/project/pdf-edit-mcp/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/AryanBV/pdf-edit-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/AryanBV/pdf-edit-mcp/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-%3E%3D3.10-blue)
+![Python](https://img.shields.io/badge/python-%3E%3D3.12-blue)
 
 > **v0.2.0 is a native Python (FastMCP) server.** Earlier 0.1.x releases were a TypeScript MCP server that shelled out to a Python `bridge.py`; v0.2.0 imports the engine in-process — **one runtime, no Node.js**, distributed on PyPI. See [Migrating from 0.1.x](#migrating-from-01x-npm).
 
@@ -63,7 +63,7 @@ Run `pdf_analyze_subset` first if you need to know the tier up front.
 
 ### Prerequisites
 
-- **Python** 3.10+ (3.12 recommended).
+- **Python** 3.12 or newer, which pdf-edit-engine needs.
 - That's it — [`pdf-edit-engine`](https://pypi.org/project/pdf-edit-engine/) installs automatically as a dependency. (`uvx` fetches everything on first run; no manual install.)
 
 ### Claude Desktop
